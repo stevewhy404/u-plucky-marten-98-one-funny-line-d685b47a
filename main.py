@@ -3,6 +3,10 @@
 
 Writes a single funny line to $MAKEFUN_OUTPUT_DIR/entry.txt
 (or /output/entry.txt when the variable is unset).
+
+Craft note: the joke works because the smartwatch, not the runner, is the
+authority in the room — it corrects the run, then files the whole workout
+under 'fiction', so the punchline lands as a verdict, not a quip.
 """
 
 import os
